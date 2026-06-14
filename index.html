@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Präteritum, Pläne und Wortschatz | Helena Mentoring</title>
+  <style>
+    :root{--red:#aa001a;--cream:#f2edec;--black:#171313;--white:#fff;--line:rgba(170,0,26,.16);--shadow:0 18px 45px rgba(23,19,19,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--black);font:17px/1.68 Arial,sans-serif}
+    h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.12;margin-top:0}h1{max-width:960px;font-size:clamp(3rem,8vw,6.8rem);letter-spacing:-.05em}h2{font-size:clamp(2.1rem,5vw,3.8rem);letter-spacing:-.035em}h3{font-size:1.45rem}p{margin-top:0}
+    button,input,select,textarea{font:inherit}button{border:1px solid var(--red);padding:.85rem 1.25rem;background:var(--red);color:var(--white);font-weight:700;cursor:pointer;transition:.2s}button:hover{background:var(--black);border-color:var(--black)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+    .hero{padding:6rem max(1.25rem,calc((100% - 1160px)/2));background:var(--cream);color:var(--red);border-bottom:1px solid var(--red)}.brand{font-family:"Lemon Tuesday","Segoe Script",cursive;font-size:1.7rem;margin-bottom:4rem}.eyebrow{color:var(--red);font-size:.7rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.hero p{max-width:760px}.pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2rem}.pill{border:1px solid var(--red);border-radius:99px;padding:.38rem .8rem;font-size:.76rem;background:var(--white)}
+    .progress{position:sticky;top:0;z-index:20;padding:.72rem max(1.25rem,calc((100% - 1160px)/2));background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}.progress-row{display:flex;justify-content:space-between;gap:1rem;font-size:.75rem;font-weight:700;text-transform:uppercase}.track{height:5px;background:var(--cream);margin-top:.4rem}.bar{height:100%;width:0;background:var(--red);transition:.35s}
+    nav{display:grid;grid-template-columns:repeat(6,1fr);width:min(1160px,calc(100% - 2rem));margin:2rem auto;background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow)}nav a{padding:1rem .5rem;color:var(--black);text-decoration:none;border-right:1px solid var(--line);font-size:.74rem;font-weight:700;text-align:center}nav a:last-child{border:0}nav a:hover{color:var(--red)}
+    main{width:min(1160px,calc(100% - 2rem));margin:auto;padding:4rem 0}section{margin-bottom:7rem;scroll-margin-top:6rem}.intro{max-width:790px;opacity:.82}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.grid.two{grid-template-columns:repeat(2,1fr)}.card,.activity{background:var(--white);border:1px solid var(--line);padding:1.6rem;box-shadow:var(--shadow)}.card p:last-child{margin-bottom:0}.label{display:block;color:var(--red);font-size:.67rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.75rem}
+    details{background:var(--white);border:1px solid var(--line);margin:.65rem 0;box-shadow:0 8px 22px rgba(23,19,19,.04)}summary{padding:1.15rem 1.3rem;cursor:pointer;font-family:"Playfair Display",Georgia,serif;font-size:1.22rem;color:var(--red)}details>div{padding:0 1.3rem 1.3rem}.vocab{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}.vocab p{margin:0;padding:.7rem .8rem;border-left:2px solid var(--red);background:var(--cream)}.vocab span{display:block;font-size:.83rem;opacity:.76}.sentence-bank p{padding:.8rem 0;margin:0;border-bottom:1px solid var(--line)}.sentence-bank p:last-child{border:0}
+    .table-wrap{overflow-x:auto}.table{width:100%;border-collapse:collapse;background:var(--white)}.table th,.table td{padding:.78rem;border:1px solid var(--line);text-align:left}.table th{color:var(--red);background:var(--cream)}
+    .activity{margin-top:2rem}.question{padding:1.4rem 0;border-bottom:1px solid var(--line)}.question strong{display:block;margin-bottom:.85rem;font-family:"Playfair Display",Georgia,serif;font-size:1.18rem}.options{display:grid;gap:.55rem}.option{display:flex;gap:.7rem;padding:.78rem;border:1px solid var(--line);cursor:pointer;background:var(--white)}.option:hover{background:var(--cream)}.option input{accent-color:var(--red)}.correct{background:var(--cream)!important;border-color:var(--black)!important}.incorrect{border-color:var(--red)!important}.feedback,.explanation{display:none;margin-top:1rem;padding:1rem;border-left:3px solid var(--red);background:var(--cream)}.feedback{font-weight:700}.feedback.show,.explanation.show{display:block}.explanation strong{display:inline;font-family:Arial,sans-serif;font-size:inherit}
+    .scenario{display:grid;grid-template-columns:1fr 260px;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--line)}select{padding:.65rem;border:1px solid var(--black);background:var(--white);width:100%}.task-tabs{display:flex;gap:.55rem;margin:1rem 0}.secondary{background:var(--white);color:var(--red)}.panel{display:none}.panel.active{display:block}textarea{width:100%;min-height:210px;padding:1rem;border:1px solid var(--black);background:var(--white)}.checklist{display:grid;gap:.6rem;margin:1rem 0;padding:1.1rem;background:var(--cream)}.checklist label{display:flex;gap:.65rem}.result{text-align:center;padding:4rem;background:var(--red);color:var(--white)}.result h2{color:var(--white)}.score{font:5rem/1 "Playfair Display",Georgia,serif}.note{border-left:3px solid var(--red);padding:1rem;background:var(--white)}
+    @media(max-width:880px){.grid,.grid.two,.vocab{grid-template-columns:1fr}nav{grid-template-columns:repeat(2,1fr)}.scenario{grid-template-columns:1fr}}@media(max-width:560px){main{width:calc(100% - 1rem)}.hero{padding:4rem 1rem}.activity,.card{padding:1rem}.task-tabs{display:grid}.task-tabs button{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand">Helena Mentoring</div>
+    <p class="eyebrow">Interaktive Deutschlektion für Adam</p>
+    <h1>Vergangenheit, Pläne und Geschichten</h1>
+    <p>Wiederhole das Präteritum, erweitere deinen Wortschatz und sprich über Schule, Musik, Arbeit und deine nächsten Pläne.</p>
+    <div class="pills"><span class="pill">Präteritum</span><span class="pill">Starke Verben</span><span class="pill">Pläne</span><span class="pill">Wortschatz</span><span class="pill">Textarbeit</span></div>
+  </header>
+
+  <div class="progress"><div class="progress-row"><span>Fortschritt</span><span id="progressText">0 / 5 Aktivitäten</span></div><div class="track"><div class="bar" id="progressBar"></div></div></div>
+  <nav><a href="#ziele">Lernziele</a><a href="#wortschatz">Wortschatz</a><a href="#grammatik">Grammatik</a><a href="#uebungen">Übungen</a><a href="#aufgabe">Abschlussaufgabe</a><a href="#ergebnis">Ergebnis</a></nav>
+
+  <main>
+    <section id="ziele">
+      <p class="eyebrow">Lernziele</p><h2>Das kannst du nach der Lektion</h2>
+      <div class="grid">
+        <article class="card"><span class="label">Vergangenheit</span><h3>Im Präteritum erzählen</h3><p>Du erkennst und verwendest wichtige regelmäßige, starke und unregelmäßige Verbformen.</p></article>
+        <article class="card"><span class="label">Alltag und Pläne</span><h3>Über dein Leben sprechen</h3><p>Du beschreibst Schule, Musik, Arbeit, eine Schulfahrt und deine Pläne.</p></article>
+        <article class="card"><span class="label">Wortschatz</span><h3>Texte besser verstehen</h3><p>Du wiederholst Ausdrücke aus den Stunden und arbeitest mit festen Wortverbindungen.</p></article>
+      </div>
+    </section>
+
+    <section id="wortschatz">
+      <p class="eyebrow">Wortschatz</p><h2>Wörter und Wendungen aus deinen Stunden</h2>
+      <p class="intro">Öffne die Themen. Die tschechischen Bedeutungen helfen dir bei der genauen Wiederholung.</p>
+      <details open><summary>Gefühle, Menschen und Leben</summary><div class="vocab">
+        <p>der Nachbar<span>soused</span></p><p>der Eifer<span>snaha, úsilí</span></p>
+        <p>jemandem böse sein<span>zlobit se na někoho</span></p><p>der Bengel<span>klacek, zmetek</span></p>
+        <p>gefährlich<span>nebezpečný</span></p><p>die Meinung<span>názor, mínění</span></p>
+        <p>das Verständnis<span>pochopení</span></p><p>stolz auf jemanden sein<span>být na někoho hrdý</span></p>
+        <p>bald / müde / manchmal / oft<span>brzy / unavený / někdy / často</span></p><p>weinen / bitterlich weinen<span>plakat / hořce plakat</span></p>
+        <p>das Leben / leben<span>život / žít</span></p><p>der Mensch, die Menschen<span>člověk, lidé</span></p>
+        <p>die Sache<span>věc</span></p><p>der Neffe<span>synovec</span></p>
+        <p>perplex<span>zmatený, zmateně</span></p><p>So geht's im Leben.<span>Tak to v životě chodí.</span></p>
+      </div></details>
+      <details><summary>Handlungen und wichtige Verben</summary><div class="vocab">
+        <p>verbringen – verbrachte – hat verbracht<span>strávit, trávit čas</span></p><p>tragen – trug – hat getragen<span>nést, nosit</span></p>
+        <p>finden – fand – hat gefunden<span>najít; považovat</span></p><p>essen – aß – hat gegessen<span>jíst</span></p>
+        <p>gehen – ging – ist gegangen<span>jít</span></p><p>können – konnte<span>moci, umět</span></p>
+        <p>trinken – trank – hat getrunken<span>pít</span></p><p>treffen – traf – hat getroffen<span>potkat, zasáhnout</span></p>
+        <p>bitten – bat – hat gebeten<span>prosit</span></p><p>kommen – kam – ist gekommen<span>přijít</span></p>
+        <p>werden – wurde – ist geworden<span>stát se; pomocné sloveso trpného rodu</span></p><p>erben<span>dědit</span></p>
+        <p>sparen / die Sparkasse<span>šetřit / spořitelna</span></p><p>fordern / nachträglich<span>požadovat / dodatečně</span></p>
+        <p>annehmen<span>přijmout</span></p><p>einladen<span>pozvat</span></p>
+        <p>rauchen / die Zigarre<span>kouřit / doutník</span></p><p>fliehen / die Flucht / der Flüchtling<span>utéct / útěk / uprchlík</span></p>
+        <p>untergehen / der Untergang<span>zaniknout / zánik</span></p><p>zerbrechen<span>rozbít, zlomit se</span></p>
+        <p>dürfen / müssen<span>smět / muset</span></p><p>zahlen / um die Wette<span>platit / o závod</span></p>
+      </div></details>
+      <details><summary>Schule, Sprachen, Musik und Pläne</summary><div class="vocab">
+        <p>die Vergangenheit / der Wiederholungstest / die Note<span>minulost / opakovací test / známka</span></p><p>Was hast du bekommen? / zufrieden<span>Co jsi dostal? / spokojený</span></p>
+        <p>das Fach, die Fächer / Mathematik<span>předmět, předměty / matematika</span></p><p>Wie oft habt ihr Sport?<span>Jak často máte tělocvik?</span></p>
+        <p>verschiedene Sprachen / die Amtssprache<span>různé jazyky / úřední jazyk</span></p><p>Die Amtssprache in Österreich ist Deutsch.<span>Úředním jazykem v Rakousku je němčina.</span></p>
+        <p>die Schulfahrt / der Abschied<span>školní výlet / rozloučení</span></p><p>in zwei Wochen / Wohin?<span>za dva týdny / Kam?</span></p>
+        <p>keine Pläne / mit den Freunden<span>žádné plány / s přáteli</span></p><p>Was hast du vor?<span>Co máš v plánu?</span></p>
+        <p>jobben / das Praktikum / nützlich<span>chodit na brigádu / praxe / užitečný</span></p><p>Ich werde in einem Restaurant arbeiten.<span>Budu pracovat v restauraci.</span></p>
+        <p>der Musiker / der Schöpfer<span>hudebník / tvůrce</span></p><p>ein Musikinstrument spielen<span>hrát na hudební nástroj</span></p>
+        <p>Er spielt Klavier. / Ich spiele Flöte.<span>Hraje na klavír. / Hraji na flétnu.</span></p><p>Wie oft übst du? / die Übung<span>Jak často cvičíš? / cvičení</span></p>
+      </div></details>
+      <details><summary>Dinge, Essen und weitere Ausdrücke</summary><div class="vocab">
+        <p>die Hose / die Wange / der Bleistift / der Buntstift<span>kalhoty / tvář / tužka / pastelka</span></p><p>bunt / hoch / lang / stundenlang<span>barevný / vysoký / dlouhý / celé hodiny</span></p>
+        <p>witzig / amüsant / toll<span>vtipný / zábavný / skvělý</span></p><p>zärtlich<span>něžně</span></p>
+        <p>das Fleisch / fleißig<span>maso / pilný</span></p><p>die Bohnen / der Rinderwahn<span>fazole / BSE</span></p>
+        <p>die Gabel / der Löffel / das Messer<span>vidlička / lžíce / nůž</span></p><p>beim Kochen<span>při vaření</span></p>
+        <p>die Schachtel / fast / kein einziger Euro<span>krabička / skoro / ani jediné euro</span></p><p>der Fürst / die Ehe / der Ehemann / die Ehefrau<span>kníže / manželství / manžel / manželka</span></p>
+        <p>die Steuer, die Steuern / das Amt<span>daň, daně / úřad</span></p><p>fort / allein / darum<span>pryč / sám / proto</span></p>
+        <p>die Bundeswehr / das Rendezvous<span>německá armáda / schůzka, rande</span></p><p>der Jägermeister<span>myslivecký mistr; název nápoje</span></p>
+        <p>nah / in der Nähe<span>blízký / v blízkosti</span></p><p>das Märchen / der Traum / träumen<span>pohádka / sen / snít</span></p>
+        <p>Angst haben vor<span>mít strach z</span></p><p>viel zu langsam / bitter<span>příliš pomalu / hořký</span></p>
+        <p>zeichnen / turnen<span>kreslit / cvičit</span></p><p>lehren / der Lehrer<span>vyučovat / učitel</span></p>
+        <p>mit sieben Jahren<span>v sedmi letech</span></p><p>Sie küsste ihn zärtlich.<span>Něžně ho políbila.</span></p>
+      </div></details>
+      <details><summary>Satzbank und Fragen</summary><div class="sentence-bank">
+        <p><strong>Hallo! Ich heiße Thomas und ich bin 16.</strong> Ich komme aus Deutschland und wohne in Freising. Das liegt in der Nähe von München.</p>
+        <p>Thomas spielt gern Fußball, surft gern im Internet und lernt Französisch.</p>
+        <p>Welche Musik hörst du am liebsten? Spielst du ein Musikinstrument? Wie lange? Wie oft übst du?</p>
+        <p>Ich finde es gut. – Ich fand es schön.</p>
+        <p>Sie küsste ihn zärtlich auf die Wange.</p>
+        <p>Mensch, ärgere dich nicht! – Einmal trifft es jeden.</p>
+        <p>Ich werde in einem Restaurant arbeiten. Das Praktikum ist nützlich.</p>
+        <p>Was hast du vor? – In zwei Wochen fahre ich auf Schulfahrt.</p>
+      </div></details>
+    </section>
+
+    <section id="grammatik">
+      <p class="eyebrow">Grammatik</p><h2>Das Präteritum praktisch</h2>
+      <p class="intro">Das Präteritum wird besonders in geschriebenen Geschichten verwendet. Bei <strong>sein</strong>, <strong>haben</strong>, <strong>werden</strong>, Modalverben und <strong>wissen</strong> ist es auch in der gesprochenen Sprache sehr üblich.</p>
+      <div class="grid">
+        <article class="card"><span class="label">Regelmäßige Verben</span><h3>Stamm + t / et</h3><p>machen → ich <strong>machte</strong><br>arbeiten → ich <strong>arbeitete</strong><br>weinen → ich <strong>weinte</strong><br>sich ärgern → ich <strong>ärgerte mich</strong></p></article>
+        <article class="card"><span class="label">Starke Verben</span><h3>Der Stamm verändert sich</h3><p>essen → ich <strong>aß</strong><br>trinken → ich <strong>trank</strong><br>kommen → ich <strong>kam</strong><br>fahren → ich <strong>fuhr</strong><br>bitten → ich <strong>bat</strong></p></article>
+        <article class="card"><span class="label">Wichtige Sonderformen</span><h3>Sehr häufig gebraucht</h3><p>sein → ich <strong>war</strong><br>haben → ich <strong>hatte</strong><br>werden → ich <strong>wurde</strong><br>können → ich <strong>konnte</strong><br>müssen → ich <strong>musste</strong></p></article>
+      </div>
+      <h3 style="margin-top:3rem">sein im Präteritum</h3>
+      <div class="table-wrap"><table class="table"><thead><tr><th>ich</th><th>du</th><th>er / sie / es</th><th>wir</th><th>ihr</th><th>sie / Sie</th></tr></thead><tbody><tr><td>war</td><td>warst</td><td>war</td><td>waren</td><td>wart</td><td>waren</td></tr></tbody></table></div>
+      <div class="grid two" style="margin-top:1rem">
+        <article class="card"><span class="label">Merke</span><h3>1. und 3. Person Singular</h3><p>Bei allen Verben im Präteritum sind die Formen für <strong>ich</strong> und <strong>er/sie/es</strong> gleich: Ich war. Er war. Ich kam. Sie kam.</p></article>
+        <article class="card"><span class="label">Passiv</span><h3>wurde + Partizip II</h3><p>Er <strong>wurde kontrolliert</strong>.<br>Ich <strong>wurde angenommen</strong>.<br>Die Jägermeister <strong>wurden kontrolliert</strong>.</p></article>
+      </div>
+      <h3 style="margin-top:3rem">Artikel und Pluralformen aus der Wiederholung</h3>
+      <div class="table-wrap"><table class="table"><thead><tr><th>Singular</th><th>Plural</th><th>Singular</th><th>Plural</th></tr></thead><tbody>
+        <tr><td>das Auto</td><td>die Autos</td><td>der Wagen</td><td>die Wagen / Wägen</td></tr>
+        <tr><td>der Schnaps</td><td>die Schnäpse</td><td>das Bier</td><td>die Biersorten</td></tr>
+        <tr><td>das Wasser</td><td>die Wässer</td><td>der Kaffee</td><td>die Kaffeesorten</td></tr>
+        <tr><td>die Schokolade</td><td>die Schokoladen</td><td>der Hund</td><td>die Hunde</td></tr>
+        <tr><td>das Kind</td><td>die Kinder</td><td>der Mann</td><td>die Männer</td></tr>
+        <tr><td>die Frau</td><td>die Frauen</td><td>das Mädchen</td><td>die Mädchen</td></tr>
+        <tr><td>das Haus</td><td>die Häuser</td><td>die Sorte</td><td>die Sorten</td></tr>
+      </tbody></table></div>
+    </section>
+
+    <section id="uebungen">
+      <p class="eyebrow">Interaktive Übungen</p><h2>Jetzt bist du dran</h2>
+      <article class="activity" data-num="1" data-type="quiz"><h3>1. Präteritum: Wähle die richtige Form</h3>
+        <div class="question" data-answer="b" data-explanation="Das Präteritum von essen lautet aß. Gegessen ist das Partizip II für das Perfekt."><strong>Gestern ___ ich im Restaurant.</strong><div class="options"><label class="option"><input type="radio" name="a1" value="a"> gegessen</label><label class="option"><input type="radio" name="a1" value="b"> aß</label><label class="option"><input type="radio" name="a1" value="c"> esste</label></div></div>
+        <div class="question" data-answer="c" data-explanation="Das starke Verb kommen bildet das Präteritum mit kam."><strong>Der Ehemann ___ ganz unverhofft hinzu.</strong><div class="options"><label class="option"><input type="radio" name="a2" value="a"> kommte</label><label class="option"><input type="radio" name="a2" value="b"> gekommen</label><label class="option"><input type="radio" name="a2" value="c"> kam</label></div></div>
+        <div class="question" data-answer="a" data-explanation="Müssen ist ein Modalverb. Die Präteritumform für wir lautet mussten."><strong>Wir ___ früh aufstehen.</strong><div class="options"><label class="option"><input type="radio" name="a3" value="a"> mussten</label><label class="option"><input type="radio" name="a3" value="b"> müssten</label><label class="option"><input type="radio" name="a3" value="c"> gemusst</label></div></div>
+        <div class="question" data-answer="b" data-explanation="Bei sein sind die Formen für ich und er gleich: ich war, er war."><strong>Er ___ gestern müde.</strong><div class="options"><label class="option"><input type="radio" name="a4" value="a"> wurde</label><label class="option"><input type="radio" name="a4" value="b"> war</label><label class="option"><input type="radio" name="a4" value="c"> hatte</label></div></div>
+        <div class="question" data-answer="c" data-explanation="Wurde kontrolliert ist Präteritum Passiv: wurde + Partizip II."><strong>Der Fahrer ___ von der Polizei kontrolliert.</strong><div class="options"><label class="option"><input type="radio" name="a5" value="a"> war</label><label class="option"><input type="radio" name="a5" value="b"> kontrollierte</label><label class="option"><input type="radio" name="a5" value="c"> wurde</label></div></div>
+        <div class="question" data-answer="a" data-explanation="Das starke Verb trinken verändert den Stammvokal: trinken → trank."><strong>Ich ___ ein Glas Wasser.</strong><div class="options"><label class="option"><input type="radio" name="a6" value="a"> trank</label><label class="option"><input type="radio" name="a6" value="b"> trinkte</label><label class="option"><input type="radio" name="a6" value="c"> getrunken</label></div></div>
+        <div class="question" data-answer="b" data-explanation="Verbringen ist unregelmäßig: verbringen → verbrachte → hat verbracht."><strong>Sie ___ den ganzen Tag im Garten.</strong><div class="options"><label class="option"><input type="radio" name="a7" value="a"> verbrang</label><label class="option"><input type="radio" name="a7" value="b"> verbrachte</label><label class="option"><input type="radio" name="a7" value="c"> verbringen</label></div></div>
+        <div class="question" data-answer="c" data-explanation="Das Präteritum von fahren lautet fuhr. Für er gibt es keine zusätzliche Endung."><strong>Er ___ nach Köln.</strong><div class="options"><label class="option"><input type="radio" name="a8" value="a"> fahrte</label><label class="option"><input type="radio" name="a8" value="b"> gefahren</label><label class="option"><input type="radio" name="a8" value="c"> fuhr</label></div></div>
+        <div class="question" data-answer="a" data-explanation="Bitten ist ein starkes Verb: bitten → bat → hat gebeten."><strong>Er ___ um Hilfe.</strong><div class="options"><label class="option"><input type="radio" name="a9" value="a"> bat</label><label class="option"><input type="radio" name="a9" value="b"> bittete</label><label class="option"><input type="radio" name="a9" value="c"> gebeten</label></div></div>
+        <div class="question" data-answer="b" data-explanation="Weinen ist regelmäßig. Im Präteritum lautet die Form für sie weinte."><strong>Sie ___ bitterlich.</strong><div class="options"><label class="option"><input type="radio" name="a10" value="a"> want</label><label class="option"><input type="radio" name="a10" value="b"> weinte</label><label class="option"><input type="radio" name="a10" value="c"> geweint</label></div></div>
+        <button class="check">Antworten prüfen</button><div class="feedback"></div>
+      </article>
+
+      <article class="activity" data-num="2" data-type="select"><h3>2. Verbinde die Bedeutung mit dem Verb</h3>
+        <div class="scenario" data-answer="erben" data-explanation="Erben bedeutet auf Tschechisch dědit."><span>dědit</span><select><option value="">Wähle</option><option>erben</option><option>sparen</option><option>fordern</option></select></div>
+        <div class="scenario" data-answer="sparen" data-explanation="Sparen bedeutet Geld nicht auszugeben und für später aufzubewahren."><span>šetřit</span><select><option value="">Wähle</option><option>treffen</option><option>sparen</option><option>tragen</option></select></div>
+        <div class="scenario" data-answer="untergehen" data-explanation="Untergehen bedeutet zaniknout oder jít ke dnu."><span>zaniknout</span><select><option value="">Wähle</option><option>untergehen</option><option>annehmen</option><option>einladen</option></select></div>
+        <div class="scenario" data-answer="jemanden einladen" data-explanation="Jemanden einladen bedeutet někoho pozvat."><span>někoho pozvat</span><select><option value="">Wähle</option><option>jemanden treffen</option><option>jemanden einladen</option><option>jemanden tragen</option></select></div>
+        <div class="scenario" data-answer="die Flucht" data-explanation="Die Flucht ist das Substantiv zum Verb fliehen."><span>útěk</span><select><option value="">Wähle</option><option>die Flucht</option><option>die Meinung</option><option>die Übung</option></select></div>
+        <div class="scenario" data-answer="der Abschied" data-explanation="Der Abschied bezeichnet eine Trennung oder ein rozloučení."><span>rozloučení</span><select><option value="">Wähle</option><option>der Eifer</option><option>der Abschied</option><option>der Untergang</option></select></div>
+        <div class="scenario" data-answer="in der Nähe" data-explanation="In der Nähe bedeutet nedaleko oder v blízkosti."><span>v blízkosti</span><select><option value="">Wähle</option><option>in der Nähe</option><option>stundenlang</option><option>nachträglich</option></select></div>
+        <div class="scenario" data-answer="nützlich" data-explanation="Nützlich beschreibt etwas, das einen praktischen Nutzen hat."><span>užitečný</span><select><option value="">Wähle</option><option>perplex</option><option>gefährlich</option><option>nützlich</option></select></div>
+        <button class="check">Antworten prüfen</button><div class="feedback"></div>
+      </article>
+
+      <article class="activity" data-num="3" data-type="quiz"><h3>3. Artikel, Plural und Sprachen</h3>
+        <div class="question" data-answer="c" data-explanation="Haus ist sächlich: das Haus. Der Plural verändert den Vokal: die Häuser."><strong>Welche Kombination ist richtig?</strong><div class="options"><label class="option"><input type="radio" name="c1" value="a"> der Haus – die Hause</label><label class="option"><input type="radio" name="c1" value="b"> die Haus – die Häuser</label><label class="option"><input type="radio" name="c1" value="c"> das Haus – die Häuser</label></div></div>
+        <div class="question" data-answer="a" data-explanation="Mann ist maskulin. Der Plural lautet Männer mit Umlaut und der Endung -er."><strong>Welche Pluralform ist richtig?</strong><div class="options"><label class="option"><input type="radio" name="c2" value="a"> der Mann – die Männer</label><label class="option"><input type="radio" name="c2" value="b"> der Mann – die Mannen</label><label class="option"><input type="radio" name="c2" value="c"> das Mann – die Männer</label></div></div>
+        <div class="question" data-answer="b" data-explanation="Mädchen ist sächlich und hat im Plural dieselbe Form: die Mädchen."><strong>Welche Form ist richtig?</strong><div class="options"><label class="option"><input type="radio" name="c3" value="a"> die Mädchen – die Mädchens</label><label class="option"><input type="radio" name="c3" value="b"> das Mädchen – die Mädchen</label><label class="option"><input type="radio" name="c3" value="c"> der Mädchen – die Mädchen</label></div></div>
+        <div class="question" data-answer="c" data-explanation="Die Amtssprache in Österreich ist Deutsch."><strong>Welche Sprache ist die Amtssprache in Österreich?</strong><div class="options"><label class="option"><input type="radio" name="c4" value="a"> Französisch</label><label class="option"><input type="radio" name="c4" value="b"> Italienisch</label><label class="option"><input type="radio" name="c4" value="c"> Deutsch</label></div></div>
+        <div class="question" data-answer="a" data-explanation="Siebenundsiebzig bezeichnet die Zahl 77. Bei Zahlen unter 100 steht zuerst der Einer, dann und, dann der Zehner."><strong>Welche Zahl ist siebenundsiebzig?</strong><div class="options"><label class="option"><input type="radio" name="c5" value="a"> 77</label><label class="option"><input type="radio" name="c5" value="b"> 70</label><label class="option"><input type="radio" name="c5" value="c"> 17</label></div></div>
+        <div class="question" data-answer="b" data-explanation="Die Franzosen sprechen Französisch."><strong>Welche Sprache sprechen die Franzosen?</strong><div class="options"><label class="option"><input type="radio" name="c6" value="a"> Französischland</label><label class="option"><input type="radio" name="c6" value="b"> Französisch</label><label class="option"><input type="radio" name="c6" value="c"> Franzose</label></div></div>
+        <button class="check">Antworten prüfen</button><div class="feedback"></div>
+      </article>
+
+      <article class="activity" data-num="4" data-type="quiz"><h3>4. Text, Musik und Pläne</h3>
+        <div class="question" data-answer="b" data-explanation="Im Text steht: Thomas wohnt in Freising."><strong>Wo wohnt Thomas?</strong><div class="options"><label class="option"><input type="radio" name="d1" value="a"> In München.</label><label class="option"><input type="radio" name="d1" value="b"> In Freising.</label><label class="option"><input type="radio" name="d1" value="c"> In Österreich.</label></div></div>
+        <div class="question" data-answer="c" data-explanation="Thomas spricht Deutsch und Englisch und lernt außerdem Französisch."><strong>Welche Sprache lernt Thomas?</strong><div class="options"><label class="option"><input type="radio" name="d2" value="a"> Tschechisch</label><label class="option"><input type="radio" name="d2" value="b"> Italienisch</label><label class="option"><input type="radio" name="d2" value="c"> Französisch</label></div></div>
+        <div class="question" data-answer="a" data-explanation="Bei einem Musikinstrument steht spielen ohne Präposition: Klavier spielen."><strong>Welcher Satz ist richtig?</strong><div class="options"><label class="option"><input type="radio" name="d3" value="a"> Er spielt Klavier.</label><label class="option"><input type="radio" name="d3" value="b"> Er spielt auf Klavier.</label><label class="option"><input type="radio" name="d3" value="c"> Er spielt mit Klavier.</label></div></div>
+        <div class="question" data-answer="b" data-explanation="Werden + Infinitiv drückt hier einen zukünftigen Plan aus: Ich werde arbeiten."><strong>Welche Aussage beschreibt einen zukünftigen Plan?</strong><div class="options"><label class="option"><input type="radio" name="d4" value="a"> Ich arbeitete in einem Restaurant.</label><label class="option"><input type="radio" name="d4" value="b"> Ich werde in einem Restaurant arbeiten.</label><label class="option"><input type="radio" name="d4" value="c"> Ich habe in einem Restaurant gearbeitet.</label></div></div>
+        <div class="question" data-answer="c" data-explanation="Was hast du vor? fragt nach Plänen oder Absichten."><strong>Welche Frage passt zu „Co máš v plánu?“</strong><div class="options"><label class="option"><input type="radio" name="d5" value="a"> Was hast du bekommen?</label><label class="option"><input type="radio" name="d5" value="b"> Was findest du?</label><label class="option"><input type="radio" name="d5" value="c"> Was hast du vor?</label></div></div>
+        <div class="question" data-answer="a" data-explanation="In zwei Wochen bezeichnet einen Zeitpunkt zwei Wochen nach heute."><strong>Was bedeutet „in zwei Wochen“?</strong><div class="options"><label class="option"><input type="radio" name="d6" value="a"> za dva týdny</label><label class="option"><input type="radio" name="d6" value="b"> před dvěma týdny</label><label class="option"><input type="radio" name="d6" value="c"> dva týdny dlouho</label></div></div>
+        <button class="check">Antworten prüfen</button><div class="feedback"></div>
+      </article>
+    </section>
+
+    <section id="aufgabe">
+      <p class="eyebrow">Abschlussaufgabe</p><h2>Früher und in zwei Wochen</h2>
+      <article class="activity" data-num="5" data-type="task">
+        <p>Wähle Schreiben oder Sprechen. Erzähle zuerst eine kurze Geschichte in der Vergangenheit. Beschreibe danach deine Pläne für die nächsten zwei Wochen.</p>
+        <div class="task-tabs"><button data-panel="write">Schreiben</button><button class="secondary" data-panel="speak">Sprechen</button></div>
+        <div class="panel active" id="write"><textarea placeholder="Letzte Woche war ich ...&#10;Ich ging ...&#10;Ich traf ...&#10;In zwei Wochen werde ich ..."></textarea></div>
+        <div class="panel" id="speak"><div class="card"><p>Sprich 2–3 Minuten. Verwende mindestens fünf Präteritumformen und beschreibe danach mindestens zwei konkrete Pläne.</p></div></div>
+        <div class="checklist">
+          <label><input type="checkbox"> Ich habe mindestens fünf Verben im Präteritum verwendet.</label>
+          <label><input type="checkbox"> Ich habe mindestens ein starkes Verb verwendet.</label>
+          <label><input type="checkbox"> Ich habe sein, haben, werden oder ein Modalverb im Präteritum verwendet.</label>
+          <label><input type="checkbox"> Ich habe mindestens fünf neue Wörter aus der Lektion verwendet.</label>
+          <label><input type="checkbox"> Ich habe zwei Pläne mit werden + Infinitiv oder einer Zeitangabe beschrieben.</label>
+        </div>
+        <button class="finish">Aufgabe abschließen</button><div class="feedback"></div>
+      </article>
+    </section>
+
+    <section id="ergebnis" class="result"><p class="eyebrow" style="color:white">Ergebnis</p><h2>Dein Fortschritt</h2><div class="score" id="score">0%</div><p id="resultText">Bearbeite die Aktivitäten.</p><button id="reset">Neu starten</button></section>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const completed = {};
+      const scores = {};
+      const totalActivities = 5;
+      const one = selector => document.querySelector(selector);
+      const all = selector => document.querySelectorAll(selector);
+
+      function updateProgress() {
+        const count = Object.keys(completed).length;
+        const values = Object.values(scores);
+        const score = values.length ? Math.round(values.reduce((sum, value) => sum + value, 0) / values.length) : 0;
+        one("#progressText").textContent = count + " / " + totalActivities + " Aktivitäten";
+        one("#progressBar").style.width = Math.round(count / totalActivities * 100) + "%";
+        one("#score").textContent = score + "%";
+        one("#resultText").textContent = count === totalActivities ? "Sehr gut, Adam! Du hast die Lektion abgeschlossen." : "Bearbeite die Aktivitäten.";
+      }
+
+      function showExplanation(item) {
+        let box = item.querySelector(".explanation");
+        if (!box) {
+          box = document.createElement("div");
+          box.className = "explanation";
+          item.appendChild(box);
+        }
+        box.innerHTML = "<strong>Warum?</strong> " + item.dataset.explanation;
+        box.classList.add("show");
+      }
+
+      function finishActivity(activity, correct, total) {
+        const feedback = activity.querySelector(".feedback");
+        feedback.textContent = correct + " von " + total + " Antworten sind richtig.";
+        feedback.classList.add("show");
+        completed[activity.dataset.num] = true;
+        scores[activity.dataset.num] = Math.round(correct / total * 100);
+        updateProgress();
+      }
+
+      document.addEventListener("click", function (event) {
+        const check = event.target.closest(".check");
+        if (check) {
+          event.preventDefault();
+          const activity = check.closest(".activity");
+          let correct = 0;
+
+          if (activity.dataset.type === "quiz") {
+            const questions = activity.querySelectorAll(".question");
+            questions.forEach(question => {
+              question.querySelectorAll(".option").forEach(option => option.classList.remove("correct", "incorrect"));
+              const answer = question.dataset.answer;
+              const selected = question.querySelector("input:checked");
+              const right = question.querySelector('input[value="' + answer + '"]');
+              if (selected && selected.value === answer) {
+                correct++;
+                selected.closest(".option").classList.add("correct");
+              } else {
+                if (selected) selected.closest(".option").classList.add("incorrect");
+                if (right) right.closest(".option").classList.add("correct");
+              }
+              showExplanation(question);
+            });
+            finishActivity(activity, correct, questions.length);
+          }
+
+          if (activity.dataset.type === "select") {
+            const scenarios = activity.querySelectorAll(".scenario");
+            scenarios.forEach(scenario => {
+              const select = scenario.querySelector("select");
+              select.classList.remove("correct", "incorrect");
+              if (select.value === scenario.dataset.answer) {
+                correct++;
+                select.classList.add("correct");
+              } else {
+                select.classList.add("incorrect");
+              }
+              showExplanation(scenario);
+            });
+            finishActivity(activity, correct, scenarios.length);
+          }
+        }
+
+        const tab = event.target.closest("[data-panel]");
+        if (tab) {
+          all(".panel").forEach(panel => panel.classList.remove("active"));
+          one("#" + tab.dataset.panel).classList.add("active");
+        }
+
+        const finish = event.target.closest(".finish");
+        if (finish) {
+          const activity = finish.closest(".activity");
+          const checks = activity.querySelectorAll(".checklist input");
+          const checked = activity.querySelectorAll(".checklist input:checked").length;
+          finishActivity(activity, checked, checks.length);
+        }
+
+        if (event.target.closest("#reset")) {
+          window.location.reload();
+        }
+      });
+
+      updateProgress();
+    });
+  </script>
+</body>
+</html>
